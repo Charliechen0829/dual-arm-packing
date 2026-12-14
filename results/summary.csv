@@ -1,0 +1,4 @@
+method,scheduled,completed,full_task_successes,full_panel_success_rate,reached_1_among_completed,reached_2_among_completed,reached_3_among_completed,reached_4_among_completed,reached_5_among_completed,reached_6_among_completed,reached_7_among_completed,vision_assigned_completed,vision_triggered,vision_impacted,vision_recovered,vision_recovery_rate,vision_finished_after_recovery,gripper_assigned_completed,gripper_triggered,gripper_impacted,gripper_recovered,gripper_recovery_rate,gripper_finished_after_recovery,mean_actions_completed,mean_drops_completed,mean_sim_time_completed,mean_wall_time_s_completed
+baseline,10,10,8,0.8,1.0,1.0,0.8,0.8,0.8,0.8,0.8,3,3,3,3,1.0,3,3,3,3,1,0.3333333333333333,1,889.9,0.3,44.495,24.98896088960755
+neso,10,10,0,0.0,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,0,,0,3,0,0,0,,0,128.6,0,114.26,1007.557691420606
+sft,10,10,8,0.8,1.0,0.9,0.9,0.9,0.9,0.8,0.8,3,2,2,2,1.0,1,3,3,3,3,1.0,3,70.3,0.3,69.24,505.8629205090052

@@ -1,0 +1,11 @@
+trial,seed,fault,success,stage,failure,drops,fault_triggered,fault_impacted,fault_recovered,actions,control_steps,sim_time,wall_time_s
+1,5058100,none,True,7,,0,False,False,False,911,911,45.55,18.572447587008355
+2,5058101,vision,True,7,,0,True,True,True,930,930,46.5,22.44244049800909
+3,5058102,gripper,True,7,,1,True,True,True,983,983,49.15,21.32369315001415
+4,5058103,none,True,7,,0,False,False,False,911,911,45.55,22.464478184003383
+5,5058104,vision,True,7,,0,True,True,True,933,933,46.65,22.166093353996985
+6,5058105,gripper,False,2,baseline retries exhausted during red,1,True,True,False,741,741,37.05,15.119942983001238
+7,5058106,none,True,7,,0,False,False,False,884,884,44.2,21.531222400983097
+8,5058107,vision,True,7,,0,True,True,True,925,925,46.25,22.08924690601998
+9,5058108,gripper,True,7,,1,True,True,True,1006,1006,50.3,24.131119138997747
+10,5058109,none,True,7,,0,False,False,False,879,879,43.95,20.829663182987133

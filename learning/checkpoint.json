@@ -1,0 +1,71 @@
+{
+  "source": "molinx-ai/Neso-4B",
+  "commit": "76f75446e79cadde4990f2fce670cb3d394f69b4",
+  "files": {
+    ".gitattributes": {
+      "size": 1570,
+      "git_blob": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "sha256": null
+    },
+    "README.md": {
+      "size": 16728,
+      "git_blob": "3ef05dcd199b3489a34951b7921e290850b45161",
+      "sha256": null
+    },
+    "chat_template.jinja": {
+      "size": 7756,
+      "git_blob": "a585dec894e63da457d9440ec6aa7caa16d20860",
+      "sha256": null
+    },
+    "config.json": {
+      "size": 3161,
+      "git_blob": "557d961b205319c6a7da5f757f565b69b3967b7d",
+      "sha256": null
+    },
+    "merges.txt": {
+      "size": 3353259,
+      "git_blob": "a494e019ca1502219fd0128658b979e5f05ae8e8",
+      "sha256": null
+    },
+    "model-00001-of-00002.safetensors": {
+      "size": 4659908232,
+      "git_blob": "dfcdaaba4a456ac73b5591598cbb0f3d843030ae",
+      "sha256": "2ba70337524b4f25a11b1a2ccc1ea5cd0394a8d5dbb0cb158b79cc80e0a4a8af"
+    },
+    "model-00002-of-00002.safetensors": {
+      "size": 4659912944,
+      "git_blob": "3f842a5a6a1e173be2a4231c90eaba4aa9d86d91",
+      "sha256": "28886fbe0dba349656cfaddc5e63af6f6fddd87e2a7aa66eb6ed2df5eaadd99f"
+    },
+    "model.safetensors.index.json": {
+      "size": 67341,
+      "git_blob": "048c70df202771c533f211a355de8cc2de8bb8ac",
+      "sha256": null
+    },
+    "preprocessor_config.json": {
+      "size": 390,
+      "git_blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "sha256": null
+    },
+    "tokenizer.json": {
+      "size": 12807982,
+      "git_blob": "a73a846725794819aa6e1c9e97d8dc9671c2006d",
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    "tokenizer_config.json": {
+      "size": 16710,
+      "git_blob": "eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1",
+      "sha256": null
+    },
+    "video_preprocessor_config.json": {
+      "size": 385,
+      "git_blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "sha256": null
+    },
+    "vocab.json": {
+      "size": 6722759,
+      "git_blob": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+      "sha256": null
+    }
+  }
+}

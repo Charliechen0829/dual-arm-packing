@@ -1,0 +1,11 @@
+mujoco==3.3.7
+numpy==2.2.6
+scipy==1.15.3
+numba==0.61.2
+opencv-python-headless==4.11.0.86
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+pillow==11.3.0
+matplotlib==3.10.3
+termcolor==3.1.0
+tqdm==4.67.1

@@ -1,0 +1,38 @@
+{
+  "method": "baseline",
+  "python": "3.13.18",
+  "mujoco": "4.1.0",
+  "robosuite": "1.5.2",
+  "n": 10,
+  "successes": 9,
+  "reached": [
+    10,
+    10,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "none": {
+    "success": 4,
+    "fault_triggered": 0,
+    "fault_impacted": 0,
+    "fault_recovered": 0,
+    "drops": 0
+  },
+  "vision": {
+    "success": 3,
+    "fault_triggered": 3,
+    "fault_impacted": 3,
+    "fault_recovered": 3,
+    "drops": 0
+  },
+  "gripper": {
+    "success": 2,
+    "fault_triggered": 3,
+    "fault_impacted": 3,
+    "fault_recovered": 2,
+    "drops": 3
+  }
+}

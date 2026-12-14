@@ -1,0 +1,11 @@
+method,seed,fault,status,success,stage,failure,drops,fault_triggered,fault_impacted,fault_recovered,actions,control_steps,sim_time,wall_time_s,error
+sft,5058100,none,completed,True,7,,0,False,False,False,55,1079,53.95,426.0026092570042,
+sft,5058101,vision,completed,False,1,control horizon exhausted,0,False,False,False,103,2400,120.0,694.1725619609933,
+sft,5058102,gripper,completed,True,7,,1,True,True,True,62,1224,61.2,465.96229782598675,
+sft,5058103,none,completed,True,7,,0,False,False,False,55,1061,53.05,426.01165856799344,
+sft,5058104,vision,completed,True,7,,0,True,True,True,66,1079,53.95,487.71230960500543,
+sft,5058105,gripper,completed,True,7,,1,True,True,True,62,1232,61.6,465.9465133159829,
+sft,5058106,none,completed,True,7,,0,False,False,False,55,1076,53.8,426.0947928050009,
+sft,5058107,vision,completed,True,7,,0,True,True,True,115,1919,95.95,719.1313457640063,
+sft,5058108,gripper,completed,False,5,control horizon exhausted,1,True,True,True,102,2400,120.0,689.4674301430059,
+sft,5058109,none,completed,True,7,,0,False,False,False,55,1071,53.55,426.04097199701937,

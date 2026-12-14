@@ -1,0 +1,9 @@
+{
+  "base": "molinx-ai/Neso-4B",
+  "revision": "76f75446e79cadde4990f2fce670cb3d394f69b4",
+  "sha256": "685e31dbd429ab64410ea9f044f35e1741e9368bb75135bd701e897145c658cd",
+  "epoch": "epoch-001",
+  "repo": "Nacgisac/dual-arm-packing-lora",
+  "commit": "90c8823078525c4387348edcd63e8452eb2ca118",
+  "config_sha256": "bdc16b40af903263b8a0907133088af5663c864574777239da27374c48c447b6"
+}

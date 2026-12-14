@@ -1,0 +1,112 @@
+[
+  {
+    "method": "sft",
+    "seed": 5058100,
+    "fault": "none",
+    "stage": 7,
+    "success": true,
+    "actions": 55,
+    "invalid_calls": 0,
+    "steps": 1079,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058101,
+    "fault": "vision",
+    "stage": 1,
+    "success": false,
+    "actions": 103,
+    "invalid_calls": 1,
+    "steps": 2400,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058102,
+    "fault": "gripper",
+    "stage": 7,
+    "success": true,
+    "actions": 62,
+    "invalid_calls": 1,
+    "steps": 1224,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058103,
+    "fault": "none",
+    "stage": 7,
+    "success": true,
+    "actions": 55,
+    "invalid_calls": 1,
+    "steps": 1061,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058104,
+    "fault": "vision",
+    "stage": 7,
+    "success": true,
+    "actions": 66,
+    "invalid_calls": 3,
+    "steps": 1079,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058105,
+    "fault": "gripper",
+    "stage": 7,
+    "success": true,
+    "actions": 62,
+    "invalid_calls": 1,
+    "steps": 1232,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058106,
+    "fault": "none",
+    "stage": 7,
+    "success": true,
+    "actions": 55,
+    "invalid_calls": 1,
+    "steps": 1076,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058107,
+    "fault": "vision",
+    "stage": 7,
+    "success": true,
+    "actions": 115,
+    "invalid_calls": 4,
+    "steps": 1919,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058108,
+    "fault": "gripper",
+    "stage": 5,
+    "success": false,
+    "actions": 102,
+    "invalid_calls": 0,
+    "steps": 2400,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  },
+  {
+    "method": "sft",
+    "seed": 5058109,
+    "fault": "none",
+    "stage": 7,
+    "success": true,
+    "actions": 55,
+    "invalid_calls": 0,
+    "steps": 1071,
+    "station_sha256": "10017f2e271f0d5d7115c67c1d8af167aeb3c767ea7162146716e2b438d8c180"
+  }
+]
