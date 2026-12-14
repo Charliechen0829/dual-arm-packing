@@ -6,6 +6,8 @@ import hashlib
 import json
 import os
 import sys
+import shutil
+import subprocess
 import time
 
 from learning.verify import verify
@@ -16,8 +18,48 @@ LORA = ROOT / "models/packing-lora"
 BASE = Path(os.environ.get("NESO_DIR", ROOT / "models/Neso-4B")).expanduser().resolve()
 
 
-def check_lora():
+def fetch_adapter(info, filename, expected):
     from huggingface_hub import hf_hub_download
+
+    dest = LORA / filename
+    if os.getenv("HF_HUB_OFFLINE") == "1":
+        raise FileNotFoundError(f"Missing offline adapter file {dest}")
+    print(f"Downloading {filename} from {info['repo']}", flush=True)
+    # 先下载到临时文件，哈希匹配后才安装。网络异常时切换到 Hub 客户端。
+    if shutil.which("curl") and os.getenv("DOWNLOAD_METHOD") != "hub":
+        temp = dest.with_suffix(dest.suffix + ".partial")
+        url = f"https://huggingface.co/{info['repo']}/resolve/{info['commit']}/{filename}?download=true"
+        proc = subprocess.run(
+            [
+                "curl",
+                "-q",
+                "-fsSL",
+                "--connect-timeout",
+                "15",
+                "--max-time",
+                "90",
+                "--proto",
+                "=https",
+                "--proto-redir",
+                "=https",
+                url,
+                "-o",
+                str(temp),
+            ]
+        )
+        if proc.returncode == 0:
+            with temp.open("rb") as f:
+                if hashlib.file_digest(f, "sha256").hexdigest() == expected:
+                    temp.replace(dest)
+                    return
+        temp.unlink(missing_ok=True)
+        print("Switching to the Hugging Face client", flush=True)
+    hf_hub_download(
+        repo_id=info["repo"], revision=info["commit"], filename=filename, token=False, local_dir=LORA
+    )
+
+
+def check_lora():
 
     info = json.loads((ROOT / "learning/adapter.json").read_text())
     if (info["base"], info["revision"]) != (SPEC["source"], SPEC["commit"]):
@@ -29,16 +71,7 @@ def check_lora():
     ):
         target = LORA / filename
         if not target.exists():
-            print(f"Downloading {filename} from {info['repo']}", flush=True)
-            file = hf_hub_download(
-                repo_id=info["repo"],
-                revision=info["commit"],
-                filename=filename,
-                token=False,
-                local_dir=LORA,
-            )
-            if Path(file).resolve() != target.resolve():
-                raise ValueError("Unexpected download destination")
+            fetch_adapter(info, filename, expected)
         with target.open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
                 raise ValueError(f"Wrong file at {target}. Move it aside and run setup again.")
