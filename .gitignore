@@ -1,0 +1,23 @@
+# Local dependencies and Python caches
+.venv*/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.cache/
+.local-*/
+# Generated simulations, checkpoints and training data
+runs/
+models/
+datasets/
+*.safetensors
+*.whl
+*.log
+*.partial
+*.incomplete
+*.zip
+# Local credentials
+.env
+.env.*
+hf_token.txt
+*token*.txt
+*.pem
